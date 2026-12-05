@@ -1,0 +1,4802 @@
+[
+    {
+        "features": {
+            "Source Port": 52431,
+            "Destination Port": 50265,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 55479,
+            "Destination Port": 53,
+            "NAT Source Port": 40449,
+            "NAT Destination Port": 53,
+            "Bytes": 184,
+            "Bytes Sent": 94,
+            "Bytes Received": 90,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 53284,
+            "Destination Port": 80,
+            "NAT Source Port": 44514,
+            "NAT Destination Port": 80,
+            "Bytes": 6995,
+            "Bytes Sent": 783,
+            "Bytes Received": 6212,
+            "Packets": 14,
+            "Elapsed Time (sec)": 317,
+            "pkts_sent": 7,
+            "pkts_received": 7
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56741,
+            "Destination Port": 53,
+            "NAT Source Port": 9430,
+            "NAT Destination Port": 53,
+            "Bytes": 814,
+            "Bytes Sent": 110,
+            "Bytes Received": 704,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49607,
+            "Destination Port": 53,
+            "NAT Source Port": 13201,
+            "NAT Destination Port": 53,
+            "Bytes": 259,
+            "Bytes Sent": 102,
+            "Bytes Received": 157,
+            "Packets": 2,
+            "Elapsed Time (sec)": 29,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 61660,
+            "Destination Port": 64097,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 58046,
+            "Destination Port": 80,
+            "NAT Source Port": 28676,
+            "NAT Destination Port": 80,
+            "Bytes": 2306,
+            "Bytes Sent": 1112,
+            "Bytes Received": 1194,
+            "Packets": 23,
+            "Elapsed Time (sec)": 76,
+            "pkts_sent": 12,
+            "pkts_received": 11
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 59270,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 64436,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 49345,
+            "Destination Port": 443,
+            "NAT Source Port": 62638,
+            "NAT Destination Port": 443,
+            "Bytes": 26156,
+            "Bytes Sent": 6762,
+            "Bytes Received": 19394,
+            "Packets": 37,
+            "Elapsed Time (sec)": 16,
+            "pkts_sent": 16,
+            "pkts_received": 21
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 36022,
+            "Destination Port": 443,
+            "NAT Source Port": 7743,
+            "NAT Destination Port": 443,
+            "Bytes": 7257,
+            "Bytes Sent": 1619,
+            "Bytes Received": 5638,
+            "Packets": 22,
+            "Elapsed Time (sec)": 275,
+            "pkts_sent": 11,
+            "pkts_received": 11
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 45754,
+            "Destination Port": 80,
+            "NAT Source Port": 23823,
+            "NAT Destination Port": 80,
+            "Bytes": 47137,
+            "Bytes Sent": 10210,
+            "Bytes Received": 36927,
+            "Packets": 80,
+            "Elapsed Time (sec)": 477,
+            "pkts_sent": 38,
+            "pkts_received": 42
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56227,
+            "Destination Port": 53,
+            "NAT Source Port": 18236,
+            "NAT Destination Port": 53,
+            "Bytes": 174,
+            "Bytes Sent": 89,
+            "Bytes Received": 85,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 2541,
+            "Destination Port": 51505,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 49418,
+            "Destination Port": 27021,
+            "NAT Source Port": 53913,
+            "NAT Destination Port": 27021,
+            "Bytes": 232,
+            "Bytes Sent": 71,
+            "Bytes Received": 161,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 65499,
+            "Destination Port": 443,
+            "NAT Source Port": 30170,
+            "NAT Destination Port": 443,
+            "Bytes": 410116,
+            "Bytes Sent": 12150,
+            "Bytes Received": 397966,
+            "Packets": 421,
+            "Elapsed Time (sec)": 16,
+            "pkts_sent": 148,
+            "pkts_received": 273
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50780,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 64086,
+            "Destination Port": 443,
+            "NAT Source Port": 16892,
+            "NAT Destination Port": 443,
+            "Bytes": 3289,
+            "Bytes Sent": 1031,
+            "Bytes Received": 2258,
+            "Packets": 13,
+            "Elapsed Time (sec)": 121,
+            "pkts_sent": 6,
+            "pkts_received": 7
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52116,
+            "Destination Port": 64692,
+            "NAT Source Port": 3805,
+            "NAT Destination Port": 64692,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 5,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64882,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 57043,
+            "Destination Port": 53,
+            "NAT Source Port": 58233,
+            "NAT Destination Port": 53,
+            "Bytes": 166,
+            "Bytes Sent": 86,
+            "Bytes Received": 80,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 6932,
+            "Destination Port": 80,
+            "NAT Source Port": 6932,
+            "NAT Destination Port": 80,
+            "Bytes": 124405,
+            "Bytes Sent": 3747,
+            "Bytes Received": 120658,
+            "Packets": 131,
+            "Elapsed Time (sec)": 38,
+            "pkts_sent": 46,
+            "pkts_received": 85
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55677,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 40806,
+            "Destination Port": 443,
+            "NAT Source Port": 37490,
+            "NAT Destination Port": 443,
+            "Bytes": 3287,
+            "Bytes Sent": 2049,
+            "Bytes Received": 1238,
+            "Packets": 12,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 7,
+            "pkts_received": 5
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55401,
+            "Destination Port": 53,
+            "NAT Source Port": 40210,
+            "NAT Destination Port": 53,
+            "Bytes": 168,
+            "Bytes Sent": 86,
+            "Bytes Received": 82,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50332,
+            "Destination Port": 80,
+            "NAT Source Port": 8939,
+            "NAT Destination Port": 80,
+            "Bytes": 5517,
+            "Bytes Sent": 2843,
+            "Bytes Received": 2674,
+            "Packets": 19,
+            "Elapsed Time (sec)": 47,
+            "pkts_sent": 10,
+            "pkts_received": 9
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 51088,
+            "Destination Port": 443,
+            "NAT Source Port": 60075,
+            "NAT Destination Port": 443,
+            "Bytes": 14025,
+            "Bytes Sent": 7301,
+            "Bytes Received": 6724,
+            "Packets": 38,
+            "Elapsed Time (sec)": 171,
+            "pkts_sent": 22,
+            "pkts_received": 16
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56569,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 5751,
+            "Destination Port": 64147,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 64357,
+            "Destination Port": 53,
+            "NAT Source Port": 13293,
+            "NAT Destination Port": 53,
+            "Bytes": 183,
+            "Bytes Sent": 94,
+            "Bytes Received": 89,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55323,
+            "Destination Port": 53,
+            "NAT Source Port": 14352,
+            "NAT Destination Port": 53,
+            "Bytes": 172,
+            "Bytes Sent": 88,
+            "Bytes Received": 84,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 60868,
+            "Destination Port": 80,
+            "NAT Source Port": 60868,
+            "NAT Destination Port": 80,
+            "Bytes": 5973,
+            "Bytes Sent": 779,
+            "Bytes Received": 5194,
+            "Packets": 17,
+            "Elapsed Time (sec)": 16,
+            "pkts_sent": 9,
+            "pkts_received": 8
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56737,
+            "Destination Port": 443,
+            "NAT Source Port": 49751,
+            "NAT Destination Port": 443,
+            "Bytes": 7915,
+            "Bytes Sent": 1926,
+            "Bytes Received": 5989,
+            "Packets": 20,
+            "Elapsed Time (sec)": 16,
+            "pkts_sent": 11,
+            "pkts_received": 9
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49832,
+            "Destination Port": 443,
+            "NAT Source Port": 25686,
+            "NAT Destination Port": 443,
+            "Bytes": 8589,
+            "Bytes Sent": 2871,
+            "Bytes Received": 5718,
+            "Packets": 26,
+            "Elapsed Time (sec)": 46,
+            "pkts_sent": 14,
+            "pkts_received": 12
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 61639,
+            "Destination Port": 37965,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 52245,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 51824,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 56283,
+            "Destination Port": 53,
+            "NAT Source Port": 17978,
+            "NAT Destination Port": 53,
+            "Bytes": 315,
+            "Bytes Sent": 102,
+            "Bytes Received": 213,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64974,
+            "Destination Port": 53,
+            "NAT Source Port": 31114,
+            "NAT Destination Port": 53,
+            "Bytes": 214,
+            "Bytes Sent": 110,
+            "Bytes Received": 104,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50010,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 49995,
+            "Destination Port": 53,
+            "NAT Source Port": 30507,
+            "NAT Destination Port": 53,
+            "Bytes": 197,
+            "Bytes Sent": 102,
+            "Bytes Received": 95,
+            "Packets": 2,
+            "Elapsed Time (sec)": 33,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55032,
+            "Destination Port": 62413,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 50224,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 50586,
+            "Destination Port": 80,
+            "NAT Source Port": 48187,
+            "NAT Destination Port": 80,
+            "Bytes": 6718,
+            "Bytes Sent": 3126,
+            "Bytes Received": 3592,
+            "Packets": 16,
+            "Elapsed Time (sec)": 78,
+            "pkts_sent": 8,
+            "pkts_received": 8
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 35371,
+            "Destination Port": 443,
+            "NAT Source Port": 55003,
+            "NAT Destination Port": 443,
+            "Bytes": 304294,
+            "Bytes Sent": 8535,
+            "Bytes Received": 295759,
+            "Packets": 302,
+            "Elapsed Time (sec)": 132,
+            "pkts_sent": 90,
+            "pkts_received": 212
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64567,
+            "Destination Port": 443,
+            "NAT Source Port": 24686,
+            "NAT Destination Port": 443,
+            "Bytes": 24984,
+            "Bytes Sent": 2042,
+            "Bytes Received": 22942,
+            "Packets": 41,
+            "Elapsed Time (sec)": 32,
+            "pkts_sent": 19,
+            "pkts_received": 22
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 60058,
+            "Destination Port": 25174,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 60955,
+            "Destination Port": 443,
+            "NAT Source Port": 4042,
+            "NAT Destination Port": 443,
+            "Bytes": 40105,
+            "Bytes Sent": 2847,
+            "Bytes Received": 37258,
+            "Packets": 61,
+            "Elapsed Time (sec)": 17,
+            "pkts_sent": 28,
+            "pkts_received": 33
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 65005,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 53163,
+            "Destination Port": 443,
+            "NAT Source Port": 16194,
+            "NAT Destination Port": 443,
+            "Bytes": 7432,
+            "Bytes Sent": 1694,
+            "Bytes Received": 5738,
+            "Packets": 23,
+            "Elapsed Time (sec)": 27,
+            "pkts_sent": 12,
+            "pkts_received": 11
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57032,
+            "Destination Port": 53,
+            "NAT Source Port": 17045,
+            "NAT Destination Port": 53,
+            "Bytes": 166,
+            "Bytes Sent": 86,
+            "Bytes Received": 80,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 51616,
+            "Destination Port": 443,
+            "NAT Source Port": 56570,
+            "NAT Destination Port": 443,
+            "Bytes": 62241,
+            "Bytes Sent": 4598,
+            "Bytes Received": 57643,
+            "Packets": 82,
+            "Elapsed Time (sec)": 170,
+            "pkts_sent": 35,
+            "pkts_received": 47
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55367,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 52348,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 56677,
+            "Destination Port": 443,
+            "NAT Source Port": 24316,
+            "NAT Destination Port": 443,
+            "Bytes": 7941,
+            "Bytes Sent": 1952,
+            "Bytes Received": 5989,
+            "Packets": 20,
+            "Elapsed Time (sec)": 15,
+            "pkts_sent": 11,
+            "pkts_received": 9
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56878,
+            "Destination Port": 53,
+            "NAT Source Port": 29099,
+            "NAT Destination Port": 53,
+            "Bytes": 94,
+            "Bytes Sent": 94,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56928,
+            "Destination Port": 53,
+            "NAT Source Port": 33620,
+            "NAT Destination Port": 53,
+            "Bytes": 172,
+            "Bytes Sent": 88,
+            "Bytes Received": 84,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 40604,
+            "Destination Port": 443,
+            "NAT Source Port": 31639,
+            "NAT Destination Port": 443,
+            "Bytes": 130,
+            "Bytes Sent": 70,
+            "Bytes Received": 60,
+            "Packets": 3,
+            "Elapsed Time (sec)": 5,
+            "pkts_sent": 2,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55820,
+            "Destination Port": 53,
+            "NAT Source Port": 49367,
+            "NAT Destination Port": 53,
+            "Bytes": 194,
+            "Bytes Sent": 102,
+            "Bytes Received": 92,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 53392,
+            "Destination Port": 53,
+            "NAT Source Port": 53392,
+            "NAT Destination Port": 53,
+            "Bytes": 832,
+            "Bytes Sent": 106,
+            "Bytes Received": 726,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 59275,
+            "Destination Port": 443,
+            "NAT Source Port": 56019,
+            "NAT Destination Port": 443,
+            "Bytes": 242735602,
+            "Bytes Sent": 5306961,
+            "Bytes Received": 237428641,
+            "Packets": 238334,
+            "Elapsed Time (sec)": 3604,
+            "pkts_sent": 81340,
+            "pkts_received": 156994
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64095,
+            "Destination Port": 1976,
+            "NAT Source Port": 59706,
+            "NAT Destination Port": 1976,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 5,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55826,
+            "Destination Port": 42771,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 34441,
+            "Destination Port": 53,
+            "NAT Source Port": 34441,
+            "NAT Destination Port": 53,
+            "Bytes": 314,
+            "Bytes Sent": 98,
+            "Bytes Received": 216,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 51980,
+            "Destination Port": 80,
+            "NAT Source Port": 2288,
+            "NAT Destination Port": 80,
+            "Bytes": 366,
+            "Bytes Sent": 240,
+            "Bytes Received": 126,
+            "Packets": 7,
+            "Elapsed Time (sec)": 25,
+            "pkts_sent": 5,
+            "pkts_received": 2
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56533,
+            "Destination Port": 443,
+            "NAT Source Port": 15782,
+            "NAT Destination Port": 443,
+            "Bytes": 306579,
+            "Bytes Sent": 19447,
+            "Bytes Received": 287132,
+            "Packets": 335,
+            "Elapsed Time (sec)": 105,
+            "pkts_sent": 129,
+            "pkts_received": 206
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 33171,
+            "Destination Port": 443,
+            "NAT Source Port": 48753,
+            "NAT Destination Port": 443,
+            "Bytes": 6509,
+            "Bytes Sent": 973,
+            "Bytes Received": 5536,
+            "Packets": 17,
+            "Elapsed Time (sec)": 25,
+            "pkts_sent": 10,
+            "pkts_received": 7
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 63906,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 38288,
+            "Destination Port": 443,
+            "NAT Source Port": 40759,
+            "NAT Destination Port": 443,
+            "Bytes": 8627,
+            "Bytes Sent": 2906,
+            "Bytes Received": 5721,
+            "Packets": 10,
+            "Elapsed Time (sec)": 121,
+            "pkts_sent": 4,
+            "pkts_received": 6
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55104,
+            "Destination Port": 53,
+            "NAT Source Port": 12993,
+            "NAT Destination Port": 53,
+            "Bytes": 733,
+            "Bytes Sent": 85,
+            "Bytes Received": 648,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 38654,
+            "Destination Port": 443,
+            "NAT Source Port": 36804,
+            "NAT Destination Port": 443,
+            "Bytes": 9144,
+            "Bytes Sent": 1783,
+            "Bytes Received": 7361,
+            "Packets": 19,
+            "Elapsed Time (sec)": 16,
+            "pkts_sent": 10,
+            "pkts_received": 9
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 53260,
+            "Destination Port": 443,
+            "NAT Source Port": 22555,
+            "NAT Destination Port": 443,
+            "Bytes": 23664,
+            "Bytes Sent": 2213,
+            "Bytes Received": 21451,
+            "Packets": 41,
+            "Elapsed Time (sec)": 323,
+            "pkts_sent": 17,
+            "pkts_received": 24
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 27076,
+            "Destination Port": 80,
+            "NAT Source Port": 27076,
+            "NAT Destination Port": 80,
+            "Bytes": 6337,
+            "Bytes Sent": 947,
+            "Bytes Received": 5390,
+            "Packets": 15,
+            "Elapsed Time (sec)": 17,
+            "pkts_sent": 8,
+            "pkts_received": 7
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 443,
+            "Destination Port": 50238,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 60,
+            "Bytes Sent": 60,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 50050,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 65344,
+            "Destination Port": 53,
+            "NAT Source Port": 52002,
+            "NAT Destination Port": 53,
+            "Bytes": 190,
+            "Bytes Sent": 90,
+            "Bytes Received": 100,
+            "Packets": 3,
+            "Elapsed Time (sec)": 60,
+            "pkts_sent": 2,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 17750,
+            "Destination Port": 30022,
+            "NAT Source Port": 45838,
+            "NAT Destination Port": 30022,
+            "Bytes": 481,
+            "Bytes Sent": 150,
+            "Bytes Received": 331,
+            "Packets": 2,
+            "Elapsed Time (sec)": 1200,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55908,
+            "Destination Port": 53,
+            "NAT Source Port": 13210,
+            "NAT Destination Port": 53,
+            "Bytes": 389,
+            "Bytes Sent": 110,
+            "Bytes Received": 279,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49824,
+            "Destination Port": 53,
+            "NAT Source Port": 4911,
+            "NAT Destination Port": 53,
+            "Bytes": 392,
+            "Bytes Sent": 88,
+            "Bytes Received": 304,
+            "Packets": 4,
+            "Elapsed Time (sec)": 53,
+            "pkts_sent": 2,
+            "pkts_received": 2
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52534,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 64790,
+            "Destination Port": 443,
+            "NAT Source Port": 44733,
+            "NAT Destination Port": 443,
+            "Bytes": 15810,
+            "Bytes Sent": 7525,
+            "Bytes Received": 8285,
+            "Packets": 35,
+            "Elapsed Time (sec)": 97,
+            "pkts_sent": 18,
+            "pkts_received": 17
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 62026,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 60106,
+            "Destination Port": 443,
+            "NAT Source Port": 61992,
+            "NAT Destination Port": 443,
+            "Bytes": 7243,
+            "Bytes Sent": 4797,
+            "Bytes Received": 2446,
+            "Packets": 42,
+            "Elapsed Time (sec)": 136,
+            "pkts_sent": 23,
+            "pkts_received": 19
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 51889,
+            "Destination Port": 44348,
+            "NAT Source Port": 63585,
+            "NAT Destination Port": 44348,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 2,
+            "Elapsed Time (sec)": 8,
+            "pkts_sent": 2,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49351,
+            "Destination Port": 53,
+            "NAT Source Port": 56042,
+            "NAT Destination Port": 53,
+            "Bytes": 166,
+            "Bytes Sent": 86,
+            "Bytes Received": 80,
+            "Packets": 2,
+            "Elapsed Time (sec)": 29,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 41502,
+            "Destination Port": 443,
+            "NAT Source Port": 22197,
+            "NAT Destination Port": 443,
+            "Bytes": 1053,
+            "Bytes Sent": 566,
+            "Bytes Received": 487,
+            "Packets": 10,
+            "Elapsed Time (sec)": 48,
+            "pkts_sent": 6,
+            "pkts_received": 4
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 65241,
+            "Destination Port": 53,
+            "NAT Source Port": 34581,
+            "NAT Destination Port": 53,
+            "Bytes": 198,
+            "Bytes Sent": 102,
+            "Bytes Received": 96,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50403,
+            "Destination Port": 53,
+            "NAT Source Port": 33399,
+            "NAT Destination Port": 53,
+            "Bytes": 168,
+            "Bytes Sent": 86,
+            "Bytes Received": 82,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 58445,
+            "Destination Port": 17500,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 53727,
+            "Destination Port": 53,
+            "NAT Source Port": 60009,
+            "NAT Destination Port": 53,
+            "Bytes": 172,
+            "Bytes Sent": 72,
+            "Bytes Received": 100,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56600,
+            "Destination Port": 443,
+            "NAT Source Port": 42581,
+            "NAT Destination Port": 443,
+            "Bytes": 13773,
+            "Bytes Sent": 6668,
+            "Bytes Received": 7105,
+            "Packets": 31,
+            "Elapsed Time (sec)": 105,
+            "pkts_sent": 19,
+            "pkts_received": 12
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 45013,
+            "Destination Port": 50584,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 51501,
+            "Destination Port": 993,
+            "NAT Source Port": 18732,
+            "NAT Destination Port": 993,
+            "Bytes": 12667,
+            "Bytes Sent": 4060,
+            "Bytes Received": 8607,
+            "Packets": 87,
+            "Elapsed Time (sec)": 32,
+            "pkts_sent": 39,
+            "pkts_received": 48
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56480,
+            "Destination Port": 53,
+            "NAT Source Port": 53765,
+            "NAT Destination Port": 53,
+            "Bytes": 755,
+            "Bytes Sent": 94,
+            "Bytes Received": 661,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49128,
+            "Destination Port": 53,
+            "NAT Source Port": 21318,
+            "NAT Destination Port": 53,
+            "Bytes": 199,
+            "Bytes Sent": 94,
+            "Bytes Received": 105,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52297,
+            "Destination Port": 443,
+            "NAT Source Port": 5562,
+            "NAT Destination Port": 443,
+            "Bytes": 3055,
+            "Bytes Sent": 1931,
+            "Bytes Received": 1124,
+            "Packets": 16,
+            "Elapsed Time (sec)": 16,
+            "pkts_sent": 9,
+            "pkts_received": 7
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 46860,
+            "Destination Port": 53,
+            "NAT Source Port": 42204,
+            "NAT Destination Port": 53,
+            "Bytes": 447,
+            "Bytes Sent": 101,
+            "Bytes Received": 346,
+            "Packets": 4,
+            "Elapsed Time (sec)": 29,
+            "pkts_sent": 2,
+            "pkts_received": 2
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 54593,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 55630,
+            "Destination Port": 53,
+            "NAT Source Port": 39473,
+            "NAT Destination Port": 53,
+            "Bytes": 197,
+            "Bytes Sent": 102,
+            "Bytes Received": 95,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56808,
+            "Destination Port": 53,
+            "NAT Source Port": 42088,
+            "NAT Destination Port": 53,
+            "Bytes": 180,
+            "Bytes Sent": 94,
+            "Bytes Received": 86,
+            "Packets": 2,
+            "Elapsed Time (sec)": 35,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52174,
+            "Destination Port": 43106,
+            "NAT Source Port": 42661,
+            "NAT Destination Port": 43106,
+            "Bytes": 258,
+            "Bytes Sent": 70,
+            "Bytes Received": 188,
+            "Packets": 4,
+            "Elapsed Time (sec)": 9,
+            "pkts_sent": 2,
+            "pkts_received": 2
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 59082,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 50263,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 41832,
+            "Destination Port": 5222,
+            "NAT Source Port": 27749,
+            "NAT Destination Port": 5222,
+            "Bytes": 3823,
+            "Bytes Sent": 1878,
+            "Bytes Received": 1945,
+            "Packets": 39,
+            "Elapsed Time (sec)": 309,
+            "pkts_sent": 22,
+            "pkts_received": 17
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57071,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 25532,
+            "Destination Port": 35440,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 146,
+            "Bytes Sent": 146,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 57398,
+            "Destination Port": 53,
+            "NAT Source Port": 10527,
+            "NAT Destination Port": 53,
+            "Bytes": 770,
+            "Bytes Sent": 102,
+            "Bytes Received": 668,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 58915,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 59436,
+            "Destination Port": 22114,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 56167,
+            "Destination Port": 53,
+            "NAT Source Port": 4828,
+            "NAT Destination Port": 53,
+            "Bytes": 178,
+            "Bytes Sent": 94,
+            "Bytes Received": 84,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49498,
+            "Destination Port": 443,
+            "NAT Source Port": 53084,
+            "NAT Destination Port": 443,
+            "Bytes": 4172,
+            "Bytes Sent": 1018,
+            "Bytes Received": 3154,
+            "Packets": 16,
+            "Elapsed Time (sec)": 27,
+            "pkts_sent": 8,
+            "pkts_received": 8
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64448,
+            "Destination Port": 53,
+            "NAT Source Port": 46885,
+            "NAT Destination Port": 53,
+            "Bytes": 353,
+            "Bytes Sent": 92,
+            "Bytes Received": 261,
+            "Packets": 4,
+            "Elapsed Time (sec)": 38,
+            "pkts_sent": 2,
+            "pkts_received": 2
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 4083,
+            "Destination Port": 443,
+            "NAT Source Port": 26942,
+            "NAT Destination Port": 443,
+            "Bytes": 2227,
+            "Bytes Sent": 1018,
+            "Bytes Received": 1209,
+            "Packets": 17,
+            "Elapsed Time (sec)": 16,
+            "pkts_sent": 8,
+            "pkts_received": 9
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 59346,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 53724,
+            "Destination Port": 443,
+            "NAT Source Port": 54768,
+            "NAT Destination Port": 443,
+            "Bytes": 499,
+            "Bytes Sent": 425,
+            "Bytes Received": 74,
+            "Packets": 4,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 3,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 44417,
+            "Destination Port": 53,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 82,
+            "Bytes Sent": 82,
+            "Bytes Received": 0,
+            "Packets": 2,
+            "Elapsed Time (sec)": 40,
+            "pkts_sent": 2,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 63779,
+            "Destination Port": 12226,
+            "NAT Source Port": 36658,
+            "NAT Destination Port": 12226,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 2,
+            "Elapsed Time (sec)": 7,
+            "pkts_sent": 2,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 61622,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 60064,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 60390,
+            "Destination Port": 56494,
+            "NAT Source Port": 54167,
+            "NAT Destination Port": 56494,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 5,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56485,
+            "Destination Port": 443,
+            "NAT Source Port": 48158,
+            "NAT Destination Port": 443,
+            "Bytes": 5711,
+            "Bytes Sent": 1208,
+            "Bytes Received": 4503,
+            "Packets": 21,
+            "Elapsed Time (sec)": 121,
+            "pkts_sent": 11,
+            "pkts_received": 10
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57555,
+            "Destination Port": 443,
+            "NAT Source Port": 43596,
+            "NAT Destination Port": 443,
+            "Bytes": 25519,
+            "Bytes Sent": 7061,
+            "Bytes Received": 18458,
+            "Packets": 37,
+            "Elapsed Time (sec)": 16,
+            "pkts_sent": 20,
+            "pkts_received": 17
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 54688,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 38579,
+            "Destination Port": 80,
+            "NAT Source Port": 3885,
+            "NAT Destination Port": 80,
+            "Bytes": 996,
+            "Bytes Sent": 507,
+            "Bytes Received": 489,
+            "Packets": 10,
+            "Elapsed Time (sec)": 200,
+            "pkts_sent": 5,
+            "pkts_received": 5
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 60026,
+            "Destination Port": 443,
+            "NAT Source Port": 10175,
+            "NAT Destination Port": 443,
+            "Bytes": 8382,
+            "Bytes Sent": 2454,
+            "Bytes Received": 5928,
+            "Packets": 44,
+            "Elapsed Time (sec)": 86,
+            "pkts_sent": 26,
+            "pkts_received": 18
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64679,
+            "Destination Port": 53,
+            "NAT Source Port": 17226,
+            "NAT Destination Port": 53,
+            "Bytes": 211,
+            "Bytes Sent": 102,
+            "Bytes Received": 109,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50824,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 54746,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 41365,
+            "Destination Port": 443,
+            "NAT Source Port": 33138,
+            "NAT Destination Port": 443,
+            "Bytes": 27475,
+            "Bytes Sent": 5634,
+            "Bytes Received": 21841,
+            "Packets": 76,
+            "Elapsed Time (sec)": 145,
+            "pkts_sent": 35,
+            "pkts_received": 41
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57052,
+            "Destination Port": 53,
+            "NAT Source Port": 21671,
+            "NAT Destination Port": 53,
+            "Bytes": 177,
+            "Bytes Sent": 94,
+            "Bytes Received": 83,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 53608,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 49556,
+            "Destination Port": 53,
+            "NAT Source Port": 59272,
+            "NAT Destination Port": 53,
+            "Bytes": 300,
+            "Bytes Sent": 100,
+            "Bytes Received": 200,
+            "Packets": 4,
+            "Elapsed Time (sec)": 44,
+            "pkts_sent": 2,
+            "pkts_received": 2
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50402,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 64726,
+            "Destination Port": 53,
+            "NAT Source Port": 39418,
+            "NAT Destination Port": 53,
+            "Bytes": 178,
+            "Bytes Sent": 94,
+            "Bytes Received": 84,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 26265,
+            "Destination Port": 37965,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 63578,
+            "Destination Port": 35440,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 42278,
+            "Destination Port": 443,
+            "NAT Source Port": 42278,
+            "NAT Destination Port": 443,
+            "Bytes": 1916,
+            "Bytes Sent": 1121,
+            "Bytes Received": 795,
+            "Packets": 19,
+            "Elapsed Time (sec)": 69,
+            "pkts_sent": 10,
+            "pkts_received": 9
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 65244,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 53012,
+            "Destination Port": 80,
+            "NAT Source Port": 53012,
+            "NAT Destination Port": 80,
+            "Bytes": 278027,
+            "Bytes Sent": 5087,
+            "Bytes Received": 272940,
+            "Packets": 288,
+            "Elapsed Time (sec)": 22,
+            "pkts_sent": 76,
+            "pkts_received": 212
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56379,
+            "Destination Port": 53,
+            "NAT Source Port": 17881,
+            "NAT Destination Port": 53,
+            "Bytes": 94,
+            "Bytes Sent": 94,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 29,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52017,
+            "Destination Port": 26175,
+            "NAT Source Port": 30441,
+            "NAT Destination Port": 26175,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 5,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 51872,
+            "Destination Port": 443,
+            "NAT Source Port": 26165,
+            "NAT Destination Port": 443,
+            "Bytes": 442,
+            "Bytes Sent": 250,
+            "Bytes Received": 192,
+            "Packets": 8,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 5,
+            "pkts_received": 3
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 16225,
+            "Destination Port": 443,
+            "NAT Source Port": 41335,
+            "NAT Destination Port": 443,
+            "Bytes": 13126,
+            "Bytes Sent": 5105,
+            "Bytes Received": 8021,
+            "Packets": 37,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 21,
+            "pkts_received": 16
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 63901,
+            "Destination Port": 42053,
+            "NAT Source Port": 50757,
+            "NAT Destination Port": 42053,
+            "Bytes": 2980,
+            "Bytes Sent": 1647,
+            "Bytes Received": 1333,
+            "Packets": 16,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 10,
+            "pkts_received": 6
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52100,
+            "Destination Port": 443,
+            "NAT Source Port": 14481,
+            "NAT Destination Port": 443,
+            "Bytes": 7711,
+            "Bytes Sent": 1717,
+            "Bytes Received": 5994,
+            "Packets": 26,
+            "Elapsed Time (sec)": 361,
+            "pkts_sent": 13,
+            "pkts_received": 13
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52876,
+            "Destination Port": 443,
+            "NAT Source Port": 52876,
+            "NAT Destination Port": 443,
+            "Bytes": 5045,
+            "Bytes Sent": 2187,
+            "Bytes Received": 2858,
+            "Packets": 16,
+            "Elapsed Time (sec)": 136,
+            "pkts_sent": 8,
+            "pkts_received": 8
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49744,
+            "Destination Port": 53,
+            "NAT Source Port": 14742,
+            "NAT Destination Port": 53,
+            "Bytes": 816,
+            "Bytes Sent": 102,
+            "Bytes Received": 714,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 18574,
+            "Destination Port": 56205,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 34239,
+            "Destination Port": 80,
+            "NAT Source Port": 12111,
+            "NAT Destination Port": 80,
+            "Bytes": 1056,
+            "Bytes Sent": 682,
+            "Bytes Received": 374,
+            "Packets": 10,
+            "Elapsed Time (sec)": 15,
+            "pkts_sent": 6,
+            "pkts_received": 4
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57061,
+            "Destination Port": 53,
+            "NAT Source Port": 26951,
+            "NAT Destination Port": 53,
+            "Bytes": 711,
+            "Bytes Sent": 87,
+            "Bytes Received": 624,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 40749,
+            "Destination Port": 5222,
+            "NAT Source Port": 28403,
+            "NAT Destination Port": 5222,
+            "Bytes": 3474,
+            "Bytes Sent": 915,
+            "Bytes Received": 2559,
+            "Packets": 34,
+            "Elapsed Time (sec)": 685,
+            "pkts_sent": 10,
+            "pkts_received": 24
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 61816,
+            "Destination Port": 80,
+            "NAT Source Port": 7127,
+            "NAT Destination Port": 80,
+            "Bytes": 2058,
+            "Bytes Sent": 589,
+            "Bytes Received": 1469,
+            "Packets": 10,
+            "Elapsed Time (sec)": 45,
+            "pkts_sent": 6,
+            "pkts_received": 4
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49257,
+            "Destination Port": 53,
+            "NAT Source Port": 2534,
+            "NAT Destination Port": 53,
+            "Bytes": 198,
+            "Bytes Sent": 101,
+            "Bytes Received": 97,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55640,
+            "Destination Port": 53,
+            "NAT Source Port": 50783,
+            "NAT Destination Port": 53,
+            "Bytes": 742,
+            "Bytes Sent": 88,
+            "Bytes Received": 654,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55414,
+            "Destination Port": 443,
+            "NAT Source Port": 59075,
+            "NAT Destination Port": 443,
+            "Bytes": 6053,
+            "Bytes Sent": 4104,
+            "Bytes Received": 1949,
+            "Packets": 31,
+            "Elapsed Time (sec)": 84,
+            "pkts_sent": 17,
+            "pkts_received": 14
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52051,
+            "Destination Port": 29868,
+            "NAT Source Port": 57987,
+            "NAT Destination Port": 29868,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 4,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49708,
+            "Destination Port": 80,
+            "NAT Source Port": 56764,
+            "NAT Destination Port": 80,
+            "Bytes": 179277,
+            "Bytes Sent": 5324,
+            "Bytes Received": 173953,
+            "Packets": 171,
+            "Elapsed Time (sec)": 108,
+            "pkts_sent": 49,
+            "pkts_received": 122
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50999,
+            "Destination Port": 443,
+            "NAT Source Port": 48896,
+            "NAT Destination Port": 443,
+            "Bytes": 33716,
+            "Bytes Sent": 17750,
+            "Bytes Received": 15966,
+            "Packets": 134,
+            "Elapsed Time (sec)": 329,
+            "pkts_sent": 72,
+            "pkts_received": 62
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 61563,
+            "Destination Port": 37807,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 53814,
+            "Destination Port": 6725,
+            "NAT Source Port": 20985,
+            "NAT Destination Port": 6725,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 4,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55955,
+            "Destination Port": 53,
+            "NAT Source Port": 53026,
+            "NAT Destination Port": 53,
+            "Bytes": 184,
+            "Bytes Sent": 94,
+            "Bytes Received": 90,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64341,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 53375,
+            "Destination Port": 443,
+            "NAT Source Port": 59892,
+            "NAT Destination Port": 443,
+            "Bytes": 4317,
+            "Bytes Sent": 1134,
+            "Bytes Received": 3183,
+            "Packets": 16,
+            "Elapsed Time (sec)": 26,
+            "pkts_sent": 9,
+            "pkts_received": 7
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52453,
+            "Destination Port": 443,
+            "NAT Source Port": 8871,
+            "NAT Destination Port": 443,
+            "Bytes": 6650,
+            "Bytes Sent": 950,
+            "Bytes Received": 5700,
+            "Packets": 18,
+            "Elapsed Time (sec)": 75,
+            "pkts_sent": 9,
+            "pkts_received": 9
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55688,
+            "Destination Port": 53,
+            "NAT Source Port": 25850,
+            "NAT Destination Port": 53,
+            "Bytes": 184,
+            "Bytes Sent": 94,
+            "Bytes Received": 90,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57159,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 59601,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 21147,
+            "Destination Port": 53,
+            "NAT Source Port": 21147,
+            "NAT Destination Port": 53,
+            "Bytes": 1413,
+            "Bytes Sent": 688,
+            "Bytes Received": 725,
+            "Packets": 3,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 2,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57288,
+            "Destination Port": 53,
+            "NAT Source Port": 40155,
+            "NAT Destination Port": 53,
+            "Bytes": 170,
+            "Bytes Sent": 87,
+            "Bytes Received": 83,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 63976,
+            "Destination Port": 53,
+            "NAT Source Port": 34685,
+            "NAT Destination Port": 53,
+            "Bytes": 200,
+            "Bytes Sent": 102,
+            "Bytes Received": 98,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56766,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 51764,
+            "Destination Port": 443,
+            "NAT Source Port": 51764,
+            "NAT Destination Port": 443,
+            "Bytes": 4632,
+            "Bytes Sent": 1725,
+            "Bytes Received": 2907,
+            "Packets": 19,
+            "Elapsed Time (sec)": 27,
+            "pkts_sent": 11,
+            "pkts_received": 8
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52667,
+            "Destination Port": 443,
+            "NAT Source Port": 52477,
+            "NAT Destination Port": 443,
+            "Bytes": 4797,
+            "Bytes Sent": 2794,
+            "Bytes Received": 2003,
+            "Packets": 20,
+            "Elapsed Time (sec)": 271,
+            "pkts_sent": 11,
+            "pkts_received": 9
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 51773,
+            "Destination Port": 23728,
+            "NAT Source Port": 8041,
+            "NAT Destination Port": 23728,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 5,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 43715,
+            "Destination Port": 443,
+            "NAT Source Port": 63901,
+            "NAT Destination Port": 443,
+            "Bytes": 81803,
+            "Bytes Sent": 3159,
+            "Bytes Received": 78644,
+            "Packets": 93,
+            "Elapsed Time (sec)": 20,
+            "pkts_sent": 33,
+            "pkts_received": 60
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 54828,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 17226,
+            "Destination Port": 35440,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 32997,
+            "Destination Port": 50584,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 50346,
+            "Destination Port": 53,
+            "NAT Source Port": 56767,
+            "NAT Destination Port": 53,
+            "Bytes": 760,
+            "Bytes Sent": 97,
+            "Bytes Received": 663,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56029,
+            "Destination Port": 53,
+            "NAT Source Port": 2806,
+            "NAT Destination Port": 53,
+            "Bytes": 346,
+            "Bytes Sent": 94,
+            "Bytes Received": 252,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64744,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 49919,
+            "Destination Port": 443,
+            "NAT Source Port": 15575,
+            "NAT Destination Port": 443,
+            "Bytes": 16012,
+            "Bytes Sent": 2097,
+            "Bytes Received": 13915,
+            "Packets": 33,
+            "Elapsed Time (sec)": 16,
+            "pkts_sent": 15,
+            "pkts_received": 18
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 65530,
+            "Destination Port": 53,
+            "NAT Source Port": 49940,
+            "NAT Destination Port": 53,
+            "Bytes": 96,
+            "Bytes Sent": 96,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 54327,
+            "Destination Port": 7000,
+            "NAT Source Port": 54327,
+            "NAT Destination Port": 7000,
+            "Bytes": 3310,
+            "Bytes Sent": 1535,
+            "Bytes Received": 1775,
+            "Packets": 15,
+            "Elapsed Time (sec)": 15,
+            "pkts_sent": 8,
+            "pkts_received": 7
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 51497,
+            "Destination Port": 443,
+            "NAT Source Port": 10165,
+            "NAT Destination Port": 443,
+            "Bytes": 350,
+            "Bytes Sent": 210,
+            "Bytes Received": 140,
+            "Packets": 6,
+            "Elapsed Time (sec)": 14,
+            "pkts_sent": 4,
+            "pkts_received": 2
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64360,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 56739,
+            "Destination Port": 443,
+            "NAT Source Port": 22996,
+            "NAT Destination Port": 443,
+            "Bytes": 795,
+            "Bytes Sent": 795,
+            "Bytes Received": 0,
+            "Packets": 2,
+            "Elapsed Time (sec)": 169,
+            "pkts_sent": 2,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 40202,
+            "Destination Port": 5222,
+            "NAT Source Port": 32011,
+            "NAT Destination Port": 5222,
+            "Bytes": 5958,
+            "Bytes Sent": 2420,
+            "Bytes Received": 3538,
+            "Packets": 40,
+            "Elapsed Time (sec)": 25,
+            "pkts_sent": 20,
+            "pkts_received": 20
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55426,
+            "Destination Port": 53,
+            "NAT Source Port": 8033,
+            "NAT Destination Port": 53,
+            "Bytes": 181,
+            "Bytes Sent": 98,
+            "Bytes Received": 83,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 2890,
+            "Destination Port": 53,
+            "NAT Source Port": 28510,
+            "NAT Destination Port": 53,
+            "Bytes": 78,
+            "Bytes Sent": 78,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 59478,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 65234,
+            "Destination Port": 53,
+            "NAT Source Port": 55204,
+            "NAT Destination Port": 53,
+            "Bytes": 248,
+            "Bytes Sent": 110,
+            "Bytes Received": 138,
+            "Packets": 2,
+            "Elapsed Time (sec)": 29,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55100,
+            "Destination Port": 53,
+            "NAT Source Port": 34612,
+            "NAT Destination Port": 53,
+            "Bytes": 182,
+            "Bytes Sent": 102,
+            "Bytes Received": 80,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 30960,
+            "Destination Port": 45679,
+            "NAT Source Port": 3682,
+            "NAT Destination Port": 45679,
+            "Bytes": 396,
+            "Bytes Sent": 396,
+            "Bytes Received": 0,
+            "Packets": 7,
+            "Elapsed Time (sec)": 3615,
+            "pkts_sent": 7,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64276,
+            "Destination Port": 53,
+            "NAT Source Port": 2055,
+            "NAT Destination Port": 53,
+            "Bytes": 436,
+            "Bytes Sent": 89,
+            "Bytes Received": 347,
+            "Packets": 4,
+            "Elapsed Time (sec)": 42,
+            "pkts_sent": 2,
+            "pkts_received": 2
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50708,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 55963,
+            "Destination Port": 443,
+            "NAT Source Port": 55963,
+            "NAT Destination Port": 443,
+            "Bytes": 8882,
+            "Bytes Sent": 1866,
+            "Bytes Received": 7016,
+            "Packets": 24,
+            "Elapsed Time (sec)": 148,
+            "pkts_sent": 13,
+            "pkts_received": 11
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57228,
+            "Destination Port": 8525,
+            "NAT Source Port": 57228,
+            "NAT Destination Port": 8525,
+            "Bytes": 138,
+            "Bytes Sent": 78,
+            "Bytes Received": 60,
+            "Packets": 2,
+            "Elapsed Time (sec)": 5,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49631,
+            "Destination Port": 53,
+            "NAT Source Port": 56350,
+            "NAT Destination Port": 53,
+            "Bytes": 198,
+            "Bytes Sent": 102,
+            "Bytes Received": 96,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49657,
+            "Destination Port": 443,
+            "NAT Source Port": 35292,
+            "NAT Destination Port": 443,
+            "Bytes": 2800,
+            "Bytes Sent": 1557,
+            "Bytes Received": 1243,
+            "Packets": 33,
+            "Elapsed Time (sec)": 53,
+            "pkts_sent": 19,
+            "pkts_received": 14
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56186,
+            "Destination Port": 53,
+            "NAT Source Port": 56186,
+            "NAT Destination Port": 53,
+            "Bytes": 233,
+            "Bytes Sent": 98,
+            "Bytes Received": 135,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 53553,
+            "Destination Port": 2297,
+            "NAT Source Port": 50955,
+            "NAT Destination Port": 2297,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 4,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 54000,
+            "Destination Port": 53,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 202,
+            "Bytes Sent": 86,
+            "Bytes Received": 116,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 33087,
+            "Destination Port": 443,
+            "NAT Source Port": 44739,
+            "NAT Destination Port": 443,
+            "Bytes": 13265,
+            "Bytes Sent": 1924,
+            "Bytes Received": 11341,
+            "Packets": 33,
+            "Elapsed Time (sec)": 201,
+            "pkts_sent": 17,
+            "pkts_received": 16
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 65077,
+            "Destination Port": 443,
+            "NAT Source Port": 2224,
+            "NAT Destination Port": 443,
+            "Bytes": 6118,
+            "Bytes Sent": 5698,
+            "Bytes Received": 420,
+            "Packets": 12,
+            "Elapsed Time (sec)": 123,
+            "pkts_sent": 6,
+            "pkts_received": 6
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50972,
+            "Destination Port": 3544,
+            "NAT Source Port": 44578,
+            "NAT Destination Port": 3544,
+            "Bytes": 409,
+            "Bytes Sent": 107,
+            "Bytes Received": 302,
+            "Packets": 4,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 2,
+            "pkts_received": 2
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 62110,
+            "Destination Port": 443,
+            "NAT Source Port": 43597,
+            "NAT Destination Port": 443,
+            "Bytes": 10390,
+            "Bytes Sent": 3051,
+            "Bytes Received": 7339,
+            "Packets": 16,
+            "Elapsed Time (sec)": 121,
+            "pkts_sent": 6,
+            "pkts_received": 10
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 38698,
+            "Destination Port": 443,
+            "NAT Source Port": 26967,
+            "NAT Destination Port": 443,
+            "Bytes": 628,
+            "Bytes Sent": 250,
+            "Bytes Received": 378,
+            "Packets": 11,
+            "Elapsed Time (sec)": 39,
+            "pkts_sent": 5,
+            "pkts_received": 6
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64540,
+            "Destination Port": 53,
+            "NAT Source Port": 29410,
+            "NAT Destination Port": 53,
+            "Bytes": 94,
+            "Bytes Sent": 94,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 36502,
+            "Destination Port": 53,
+            "NAT Source Port": 33412,
+            "NAT Destination Port": 53,
+            "Bytes": 168,
+            "Bytes Sent": 78,
+            "Bytes Received": 90,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 63085,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 6881,
+            "Destination Port": 19215,
+            "NAT Source Port": 41309,
+            "NAT Destination Port": 19215,
+            "Bytes": 509,
+            "Bytes Sent": 150,
+            "Bytes Received": 359,
+            "Packets": 2,
+            "Elapsed Time (sec)": 1199,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56767,
+            "Destination Port": 53,
+            "NAT Source Port": 44423,
+            "NAT Destination Port": 53,
+            "Bytes": 177,
+            "Bytes Sent": 94,
+            "Bytes Received": 83,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 16570,
+            "Destination Port": 25174,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 60332,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 54652,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 56406,
+            "Destination Port": 22114,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 53677,
+            "Destination Port": 10657,
+            "NAT Source Port": 55902,
+            "NAT Destination Port": 10657,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 4,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57188,
+            "Destination Port": 8525,
+            "NAT Source Port": 57188,
+            "NAT Destination Port": 8525,
+            "Bytes": 138,
+            "Bytes Sent": 78,
+            "Bytes Received": 60,
+            "Packets": 2,
+            "Elapsed Time (sec)": 6,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56354,
+            "Destination Port": 53,
+            "NAT Source Port": 56354,
+            "NAT Destination Port": 53,
+            "Bytes": 214,
+            "Bytes Sent": 97,
+            "Bytes Received": 117,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49313,
+            "Destination Port": 53,
+            "NAT Source Port": 45650,
+            "NAT Destination Port": 53,
+            "Bytes": 199,
+            "Bytes Sent": 102,
+            "Bytes Received": 97,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49690,
+            "Destination Port": 50265,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 54280,
+            "Destination Port": 3396,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 60,
+            "Bytes Sent": 60,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 56085,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 64693,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 52560,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 60010,
+            "Destination Port": 443,
+            "NAT Source Port": 42426,
+            "NAT Destination Port": 443,
+            "Bytes": 4795,
+            "Bytes Sent": 2875,
+            "Bytes Received": 1920,
+            "Packets": 19,
+            "Elapsed Time (sec)": 143,
+            "pkts_sent": 10,
+            "pkts_received": 9
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 27005,
+            "Destination Port": 32039,
+            "NAT Source Port": 29232,
+            "NAT Destination Port": 32039,
+            "Bytes": 883,
+            "Bytes Sent": 126,
+            "Bytes Received": 757,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64850,
+            "Destination Port": 53,
+            "NAT Source Port": 13429,
+            "NAT Destination Port": 53,
+            "Bytes": 166,
+            "Bytes Sent": 85,
+            "Bytes Received": 81,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52474,
+            "Destination Port": 443,
+            "NAT Source Port": 15526,
+            "NAT Destination Port": 443,
+            "Bytes": 14908,
+            "Bytes Sent": 4027,
+            "Bytes Received": 10881,
+            "Packets": 28,
+            "Elapsed Time (sec)": 136,
+            "pkts_sent": 11,
+            "pkts_received": 17
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64169,
+            "Destination Port": 53,
+            "NAT Source Port": 31527,
+            "NAT Destination Port": 53,
+            "Bytes": 209,
+            "Bytes Sent": 110,
+            "Bytes Received": 99,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 65238,
+            "Destination Port": 53,
+            "NAT Source Port": 13271,
+            "NAT Destination Port": 53,
+            "Bytes": 86,
+            "Bytes Sent": 86,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49418,
+            "Destination Port": 27015,
+            "NAT Source Port": 44388,
+            "NAT Destination Port": 27015,
+            "Bytes": 71,
+            "Bytes Sent": 71,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50680,
+            "Destination Port": 443,
+            "NAT Source Port": 16561,
+            "NAT Destination Port": 443,
+            "Bytes": 7066,
+            "Bytes Sent": 1129,
+            "Bytes Received": 5937,
+            "Packets": 19,
+            "Elapsed Time (sec)": 172,
+            "pkts_sent": 9,
+            "pkts_received": 10
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55004,
+            "Destination Port": 53,
+            "NAT Source Port": 63304,
+            "NAT Destination Port": 53,
+            "Bytes": 270,
+            "Bytes Sent": 102,
+            "Bytes Received": 168,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 33818,
+            "Destination Port": 53,
+            "NAT Source Port": 62977,
+            "NAT Destination Port": 53,
+            "Bytes": 168,
+            "Bytes Sent": 78,
+            "Bytes Received": 90,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50595,
+            "Destination Port": 80,
+            "NAT Source Port": 62524,
+            "NAT Destination Port": 80,
+            "Bytes": 2049,
+            "Bytes Sent": 1065,
+            "Bytes Received": 984,
+            "Packets": 15,
+            "Elapsed Time (sec)": 78,
+            "pkts_sent": 8,
+            "pkts_received": 7
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 62039,
+            "Destination Port": 443,
+            "NAT Source Port": 46235,
+            "NAT Destination Port": 443,
+            "Bytes": 356,
+            "Bytes Sent": 60,
+            "Bytes Received": 296,
+            "Packets": 6,
+            "Elapsed Time (sec)": 18,
+            "pkts_sent": 2,
+            "pkts_received": 4
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55646,
+            "Destination Port": 53,
+            "NAT Source Port": 23408,
+            "NAT Destination Port": 53,
+            "Bytes": 182,
+            "Bytes Sent": 93,
+            "Bytes Received": 89,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49841,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 49899,
+            "Destination Port": 53,
+            "NAT Source Port": 23402,
+            "NAT Destination Port": 53,
+            "Bytes": 718,
+            "Bytes Sent": 94,
+            "Bytes Received": 624,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49418,
+            "Destination Port": 27019,
+            "NAT Source Port": 50504,
+            "NAT Destination Port": 27019,
+            "Bytes": 71,
+            "Bytes Sent": 71,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 59728,
+            "Destination Port": 80,
+            "NAT Source Port": 65227,
+            "NAT Destination Port": 80,
+            "Bytes": 821011,
+            "Bytes Sent": 16040,
+            "Bytes Received": 804971,
+            "Packets": 778,
+            "Elapsed Time (sec)": 100,
+            "pkts_sent": 238,
+            "pkts_received": 540
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50971,
+            "Destination Port": 443,
+            "NAT Source Port": 37029,
+            "NAT Destination Port": 443,
+            "Bytes": 469,
+            "Bytes Sent": 403,
+            "Bytes Received": 66,
+            "Packets": 4,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 3,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57915,
+            "Destination Port": 443,
+            "NAT Source Port": 51000,
+            "NAT Destination Port": 443,
+            "Bytes": 4103,
+            "Bytes Sent": 2950,
+            "Bytes Received": 1153,
+            "Packets": 26,
+            "Elapsed Time (sec)": 131,
+            "pkts_sent": 16,
+            "pkts_received": 10
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 52288,
+            "Destination Port": 443,
+            "NAT Source Port": 59643,
+            "NAT Destination Port": 443,
+            "Bytes": 38314,
+            "Bytes Sent": 11683,
+            "Bytes Received": 26631,
+            "Packets": 76,
+            "Elapsed Time (sec)": 34,
+            "pkts_sent": 38,
+            "pkts_received": 38
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 62973,
+            "Destination Port": 51505,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 59364,
+            "Destination Port": 44847,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 64066,
+            "Destination Port": 23718,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 57326,
+            "Destination Port": 443,
+            "NAT Source Port": 3757,
+            "NAT Destination Port": 443,
+            "Bytes": 64382,
+            "Bytes Sent": 9305,
+            "Bytes Received": 55077,
+            "Packets": 101,
+            "Elapsed Time (sec)": 123,
+            "pkts_sent": 41,
+            "pkts_received": 60
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 61827,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 56889,
+            "Destination Port": 53,
+            "NAT Source Port": 27210,
+            "NAT Destination Port": 53,
+            "Bytes": 211,
+            "Bytes Sent": 110,
+            "Bytes Received": 101,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64055,
+            "Destination Port": 53,
+            "NAT Source Port": 52345,
+            "NAT Destination Port": 53,
+            "Bytes": 181,
+            "Bytes Sent": 94,
+            "Bytes Received": 87,
+            "Packets": 2,
+            "Elapsed Time (sec)": 29,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49207,
+            "Destination Port": 443,
+            "NAT Source Port": 35553,
+            "NAT Destination Port": 443,
+            "Bytes": 9852,
+            "Bytes Sent": 2190,
+            "Bytes Received": 7662,
+            "Packets": 49,
+            "Elapsed Time (sec)": 257,
+            "pkts_sent": 22,
+            "pkts_received": 27
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55349,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 50895,
+            "Destination Port": 80,
+            "NAT Source Port": 56986,
+            "NAT Destination Port": 80,
+            "Bytes": 9046,
+            "Bytes Sent": 1139,
+            "Bytes Received": 7907,
+            "Packets": 20,
+            "Elapsed Time (sec)": 255,
+            "pkts_sent": 11,
+            "pkts_received": 9
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 42922,
+            "Destination Port": 80,
+            "NAT Source Port": 41285,
+            "NAT Destination Port": 80,
+            "Bytes": 234,
+            "Bytes Sent": 234,
+            "Bytes Received": 0,
+            "Packets": 4,
+            "Elapsed Time (sec)": 12,
+            "pkts_sent": 4,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 59864,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 54238,
+            "Destination Port": 443,
+            "NAT Source Port": 21116,
+            "NAT Destination Port": 443,
+            "Bytes": 499,
+            "Bytes Sent": 425,
+            "Bytes Received": 74,
+            "Packets": 4,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 3,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 51710,
+            "Destination Port": 43069,
+            "NAT Source Port": 28929,
+            "NAT Destination Port": 43069,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 5,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 63287,
+            "Destination Port": 44847,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 59843,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 65036,
+            "Destination Port": 53,
+            "NAT Source Port": 4183,
+            "NAT Destination Port": 53,
+            "Bytes": 199,
+            "Bytes Sent": 102,
+            "Bytes Received": 97,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 63924,
+            "Destination Port": 53,
+            "NAT Source Port": 40615,
+            "NAT Destination Port": 53,
+            "Bytes": 214,
+            "Bytes Sent": 102,
+            "Bytes Received": 112,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49775,
+            "Destination Port": 53,
+            "NAT Source Port": 55039,
+            "NAT Destination Port": 53,
+            "Bytes": 399,
+            "Bytes Sent": 93,
+            "Bytes Received": 306,
+            "Packets": 4,
+            "Elapsed Time (sec)": 41,
+            "pkts_sent": 2,
+            "pkts_received": 2
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 65131,
+            "Destination Port": 53,
+            "NAT Source Port": 31647,
+            "NAT Destination Port": 53,
+            "Bytes": 168,
+            "Bytes Sent": 86,
+            "Bytes Received": 82,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 53928,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 59295,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 64989,
+            "Destination Port": 53,
+            "NAT Source Port": 29167,
+            "NAT Destination Port": 53,
+            "Bytes": 214,
+            "Bytes Sent": 94,
+            "Bytes Received": 120,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 27005,
+            "Destination Port": 37569,
+            "NAT Source Port": 6063,
+            "NAT Destination Port": 37569,
+            "Bytes": 880,
+            "Bytes Sent": 126,
+            "Bytes Received": 754,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64296,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 55158,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 55154,
+            "Destination Port": 443,
+            "NAT Source Port": 28417,
+            "NAT Destination Port": 443,
+            "Bytes": 1610,
+            "Bytes Sent": 771,
+            "Bytes Received": 839,
+            "Packets": 22,
+            "Elapsed Time (sec)": 120,
+            "pkts_sent": 11,
+            "pkts_received": 11
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 60306,
+            "Destination Port": 443,
+            "NAT Source Port": 28741,
+            "NAT Destination Port": 443,
+            "Bytes": 9188,
+            "Bytes Sent": 3421,
+            "Bytes Received": 5767,
+            "Packets": 43,
+            "Elapsed Time (sec)": 83,
+            "pkts_sent": 19,
+            "pkts_received": 24
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57356,
+            "Destination Port": 443,
+            "NAT Source Port": 4225,
+            "NAT Destination Port": 443,
+            "Bytes": 7802,
+            "Bytes Sent": 4189,
+            "Bytes Received": 3613,
+            "Packets": 22,
+            "Elapsed Time (sec)": 136,
+            "pkts_sent": 11,
+            "pkts_received": 11
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55704,
+            "Destination Port": 53,
+            "NAT Source Port": 11582,
+            "NAT Destination Port": 53,
+            "Bytes": 260,
+            "Bytes Sent": 102,
+            "Bytes Received": 158,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55872,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 51864,
+            "Destination Port": 38544,
+            "NAT Source Port": 39396,
+            "NAT Destination Port": 38544,
+            "Bytes": 1345,
+            "Bytes Sent": 679,
+            "Bytes Received": 666,
+            "Packets": 9,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 5,
+            "pkts_received": 4
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55059,
+            "Destination Port": 443,
+            "NAT Source Port": 19056,
+            "NAT Destination Port": 443,
+            "Bytes": 32852,
+            "Bytes Sent": 17447,
+            "Bytes Received": 15405,
+            "Packets": 61,
+            "Elapsed Time (sec)": 64,
+            "pkts_sent": 32,
+            "pkts_received": 29
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57835,
+            "Destination Port": 443,
+            "NAT Source Port": 21443,
+            "NAT Destination Port": 443,
+            "Bytes": 9125,
+            "Bytes Sent": 3736,
+            "Bytes Received": 5389,
+            "Packets": 19,
+            "Elapsed Time (sec)": 120,
+            "pkts_sent": 10,
+            "pkts_received": 9
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 56717,
+            "Destination Port": 53,
+            "NAT Source Port": 51715,
+            "NAT Destination Port": 53,
+            "Bytes": 172,
+            "Bytes Sent": 88,
+            "Bytes Received": 84,
+            "Packets": 2,
+            "Elapsed Time (sec)": 31,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 49320,
+            "Destination Port": 443,
+            "NAT Source Port": 28886,
+            "NAT Destination Port": 443,
+            "Bytes": 2371,
+            "Bytes Sent": 1839,
+            "Bytes Received": 532,
+            "Packets": 14,
+            "Elapsed Time (sec)": 45,
+            "pkts_sent": 8,
+            "pkts_received": 6
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 51834,
+            "Destination Port": 30309,
+            "NAT Source Port": 65352,
+            "NAT Destination Port": 30309,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 2,
+            "Elapsed Time (sec)": 7,
+            "pkts_sent": 2,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 39042,
+            "Destination Port": 443,
+            "NAT Source Port": 16986,
+            "NAT Destination Port": 443,
+            "Bytes": 19733,
+            "Bytes Sent": 3606,
+            "Bytes Received": 16127,
+            "Packets": 43,
+            "Elapsed Time (sec)": 16,
+            "pkts_sent": 22,
+            "pkts_received": 21
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 25772,
+            "Destination Port": 7302,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 62,
+            "Bytes Sent": 62,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 53475,
+            "Destination Port": 3389,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 52603,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 41603,
+            "Destination Port": 443,
+            "NAT Source Port": 56421,
+            "NAT Destination Port": 443,
+            "Bytes": 16028,
+            "Bytes Sent": 3246,
+            "Bytes Received": 12782,
+            "Packets": 37,
+            "Elapsed Time (sec)": 272,
+            "pkts_sent": 19,
+            "pkts_received": 18
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55201,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 64957,
+            "Destination Port": 5555,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 60,
+            "Bytes Sent": 60,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "deny"
+    },
+    {
+        "features": {
+            "Source Port": 53602,
+            "Destination Port": 12395,
+            "NAT Source Port": 26422,
+            "NAT Destination Port": 12395,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 2,
+            "Elapsed Time (sec)": 7,
+            "pkts_sent": 2,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 28132,
+            "Destination Port": 53,
+            "NAT Source Port": 28132,
+            "NAT Destination Port": 53,
+            "Bytes": 176,
+            "Bytes Sent": 78,
+            "Bytes Received": 98,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 55312,
+            "Destination Port": 53,
+            "NAT Source Port": 35283,
+            "NAT Destination Port": 53,
+            "Bytes": 438,
+            "Bytes Sent": 180,
+            "Bytes Received": 258,
+            "Packets": 6,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 3,
+            "pkts_received": 3
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 50766,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    },
+    {
+        "features": {
+            "Source Port": 55942,
+            "Destination Port": 53,
+            "NAT Source Port": 36132,
+            "NAT Destination Port": 53,
+            "Bytes": 197,
+            "Bytes Sent": 102,
+            "Bytes Received": 95,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 57053,
+            "Destination Port": 53,
+            "NAT Source Port": 14001,
+            "NAT Destination Port": 53,
+            "Bytes": 211,
+            "Bytes Sent": 102,
+            "Bytes Received": 109,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 63934,
+            "Destination Port": 55027,
+            "NAT Source Port": 48051,
+            "NAT Destination Port": 55027,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 2,
+            "Elapsed Time (sec)": 8,
+            "pkts_sent": 2,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 63923,
+            "Destination Port": 59177,
+            "NAT Source Port": 7249,
+            "NAT Destination Port": 59177,
+            "Bytes": 66,
+            "Bytes Sent": 66,
+            "Bytes Received": 0,
+            "Packets": 2,
+            "Elapsed Time (sec)": 7,
+            "pkts_sent": 2,
+            "pkts_received": 0
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 64615,
+            "Destination Port": 53,
+            "NAT Source Port": 13915,
+            "NAT Destination Port": 53,
+            "Bytes": 386,
+            "Bytes Sent": 134,
+            "Bytes Received": 252,
+            "Packets": 2,
+            "Elapsed Time (sec)": 30,
+            "pkts_sent": 1,
+            "pkts_received": 1
+        },
+        "expected_action": "allow"
+    },
+    {
+        "features": {
+            "Source Port": 51543,
+            "Destination Port": 445,
+            "NAT Source Port": 0,
+            "NAT Destination Port": 0,
+            "Bytes": 70,
+            "Bytes Sent": 70,
+            "Bytes Received": 0,
+            "Packets": 1,
+            "Elapsed Time (sec)": 0,
+            "pkts_sent": 1,
+            "pkts_received": 0
+        },
+        "expected_action": "drop"
+    }
+]
